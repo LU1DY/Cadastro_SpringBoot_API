@@ -1,4 +1,4 @@
-# 📦 Projeto API REST com Spring Boot e MySQL
+# 📦 Projeto API REST com Spring Boot e MySQL - Parcelamento
 
 Este é um projeto de exemplo de uma **API RESTful** desenvolvida com **Spring Boot**, utilizando **MySQL** como banco de dados relacional e o **IntelliJ IDEA** como ambiente de desenvolvimento.
 
