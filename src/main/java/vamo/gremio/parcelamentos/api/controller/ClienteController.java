@@ -15,8 +15,8 @@ public class ClienteController {
         var c1 = new Cliente();
         var c2 = new Cliente();
         c1.setId(1L);
-        c1.setNome("Geromel");
-        c1.setEmail("geromel@gmail.com");
+        c1.setNome("Luiz Suárez");
+        c1.setEmail("LuizAlberto@gmail.com");
         c1.setTelefone("37373737337");
 
         c2.setId(2L);
