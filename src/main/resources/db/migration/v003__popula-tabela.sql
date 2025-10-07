@@ -1,0 +1,10 @@
+INSERT INTO cliente (nome, fone, email) VALUES ('Ana Silva', '11987654321', 'ana.silva@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Bruno Souza', '21999887766', 'bruno.souza@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Carlos Pereira', '31988776655', 'carlos.pereira@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Daniela Costa', '41977665544', 'daniela.costa@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Eduardo Lima', '51966554433', 'eduardo.lima@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Fernanda Rocha', '61955443322', 'fernanda.rocha@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Gabriel Martins', '71944332211', 'gabriel.martins@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Helena Dias', '81933221100', 'helena.dias@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Igor Ferreira', '91922110099', 'igor.ferreira@email.com');
+INSERT INTO cliente (nome, fone, email) VALUES ('Juliana Mendes', '11911009988', 'juliana.mendes@email.com');
