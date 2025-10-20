@@ -1,2 +1,2 @@
-alter table cliente
-rename column telefone to fone;
+ALTER TABLE cliente
+RENAME COLUMN telefone TO fone;

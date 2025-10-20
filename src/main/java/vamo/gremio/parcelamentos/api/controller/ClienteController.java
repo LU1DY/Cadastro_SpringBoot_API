@@ -1,20 +1,27 @@
 package vamo.gremio.parcelamentos.api.controller;
 
-import jakarta.persistence.EntityManager;
-import jakarta.persistence.PersistenceContext;
+import lombok.AllArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 import vamo.gremio.parcelamentos.domain.model.Cliente;
+import vamo.gremio.parcelamentos.domain.repository.ClienteRepository;
 
-import java.util.Arrays;
 import java.util.List;
 
+@AllArgsConstructor
 @RestController
 public class ClienteController {
-    @PersistenceContext
-    private EntityManager manager;
+
+    private final ClienteRepository clienteRepository;
+
+
+
     @GetMapping ("/clientes")
-    public List<Cliente> listar() {
-    return manager.createQuery("from Cliente", Cliente.class).getResultList();
+    public List<Cliente> listar(){
+
+        return clienteRepository.findByNome("Keanu Reves");
     }
+
+
 }
+
