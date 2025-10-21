@@ -31,9 +31,9 @@ public class ClienteController {
 
         if (cliente.isPresent()) {
             return ResponseEntity.ok(cliente.get());
-        } else {
-            return ResponseEntity.notFound().build();
         }
+        return ResponseEntity.notFound().build();
+
 
     }
 }
