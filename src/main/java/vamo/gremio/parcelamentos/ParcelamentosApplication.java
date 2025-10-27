@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class ParcelamentosApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ParcelamentosApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(ParcelamentosApplication.class, args);
+    }
 
 }
