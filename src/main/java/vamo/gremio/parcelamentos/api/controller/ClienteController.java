@@ -56,4 +56,14 @@ public class ClienteController {
         }
     }
 
+    @DeleteMapping("/{clienteId}")
+    public ResponseEntity<Cliente> excluir(@PathVariable Long clienteId, @RequestBody Cliente cliente) {
+        if (!clienteRepository.existsById(clienteId)) {
+            return ResponseEntity.notFound().build();
+        } else {
+           clienteRepository.deleteById(clienteId);
+           return ResponseEntity.noContent().build();
+        }
+    }
+
 }
