@@ -12,11 +12,12 @@ import java.util.Optional;
 
 @AllArgsConstructor
 @RestController
+@RequestMapping("/clientes")
 public class ClienteController {
 
     private final ClienteRepository clienteRepository;
 
-    @RequestMapping("/clientes")
+    @GetMapping
     public List<Cliente> listar(){
 
         return clienteRepository.findAll();
@@ -38,7 +39,8 @@ public class ClienteController {
 
     @ResponseStatus(HttpStatus.CREATED)
     @PostMapping
-    public Cliente inserir(@RequestBody Cliente cliente) {
+    public Cliente inserir (@RequestBody Cliente cliente) {
         return clienteRepository.save(cliente);
     }
+
 }
