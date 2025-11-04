@@ -1,5 +1,6 @@
 package vamo.gremio.parcelamentos.api.controller;
 
+import jakarta.validation.Valid;
 import vamo.gremio.parcelamentos.domain.model.Cliente;
 import vamo.gremio.parcelamentos.domain.repository.ClienteRepository;
 import lombok.AllArgsConstructor;
@@ -39,7 +40,7 @@ public class ClienteController {
 
     @ResponseStatus(HttpStatus.CREATED)
     @PostMapping
-    public Cliente inserir (@RequestBody Cliente cliente) {
+    public Cliente inserir (@Valid @RequestBody Cliente cliente) {
         return clienteRepository.save(cliente);
     }
 
